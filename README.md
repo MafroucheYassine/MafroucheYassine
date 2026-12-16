@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Yassine Mafrouche 👋
 
-<!--
-**MafroucheYassine/MafroucheYassine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Artificial Intelligence • Intelligent Systems • Computer Science
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence, mathematics, algorithms, and the future of intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring ambitious ideas, understanding how intelligence works, and discovering new possibilities at the intersection of science and technology.
+
+Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Intelligent Systems
+- Mathematics & Algorithms
+- Computer Science
+- Emerging Technologies
+
+Connect with Me
+
+- "LinkedIn" (https://www.linkedin.com/in/yassine-mafrouche-930563456)
+- "X (Twitter)" (https://x.com/YassinMafrouche)
+
+---
+
+Curiosity drives innovation. Ideas shape the future.
